@@ -1,0 +1,13 @@
+[package]
+name = "kronwasm-tests"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+publish = false
+
+[dev-dependencies]
+kron-format = { path = "../crates/kron-format" }
+net-replay = { path = "../crates/net-replay" }
+runtime-engine = { path = "../crates/runtime-engine" }
+telemetry = { path = "../crates/telemetry" }

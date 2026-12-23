@@ -1,0 +1,15 @@
+[package]
+name = "runtime-engine"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+kron-format.workspace = true
+net-replay.workspace = true
+telemetry.workspace = true
+wasmi.workspace = true
+
+[dev-dependencies]
+wat.workspace = true

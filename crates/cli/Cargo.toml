@@ -1,0 +1,20 @@
+[package]
+name = "cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+kron-format.workspace = true
+net-replay.workspace = true
+runtime-engine.workspace = true
+telemetry.workspace = true
+diagnose.workspace = true
+ed25519-dalek.workspace = true
+getrandom.workspace = true
+wat.workspace = true
+
+[[bin]]
+name = "kw"
+path = "src/main.rs"

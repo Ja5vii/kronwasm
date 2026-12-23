@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "kw.diff/1",
+  "type": "object",
+  "required": ["schema", "items"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": { "const": "kw.diff/1" },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "kind", "offset", "exchange", "detail"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^E[0-9]+$" },
+          "kind": { "enum": ["module", "input", "outcome", "network", "checkpoint", "memory", "log"] },
+          "offset": { "type": ["integer", "null"], "minimum": 0 },
+          "exchange": { "type": ["integer", "null"], "minimum": 0 },
+          "detail": { "type": "string" }
+        }
+      }
+    }
+  }
+}
